@@ -1,0 +1,5 @@
+{
+  "name": "Mercado Libre Product Extractor",
+  "description": "An elegant web application to accurately extract product information such as title, description, technical specifications, and images from a Mercado Libre product page URL by parsing its HTML content. The extracted data can be downloaded in JSON format.",
+  "requestFramePermissions": []
+}
